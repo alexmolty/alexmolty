@@ -2,7 +2,7 @@ Hi! This is my coding activity
 <!--START_SECTION:waka-->
 
 ```txt
-From: 20 April 2025 - To: 31 December 2026
+From: 20 April 2025 - To: 01 January 2027
 
 Total Time: 597 hrs 21 mins
 
